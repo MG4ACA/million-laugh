@@ -6,12 +6,16 @@
     "dev": "nuxt dev",
     "build": "nuxt build",
     "generate": "nuxt generate",
-    "preview": "nuxt preview"
+    "preview": "nuxt preview",
+    "postgenerate": "node public/scripts/generate-sitemap.js"
   },
   "dependencies": {
     "@emailjs/browser": "^5.0.3",
     "nuxt": "^4.0.0",
     "vue": "latest",
     "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@nuxtjs/sitemap": "^5.3.5"
   }
 }
