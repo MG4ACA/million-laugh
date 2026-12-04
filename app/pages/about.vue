@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { mission } from '~/data/site';
-useHead({ title: 'About | Million Laugh Entertainment' });
+usePageSeo(
+  'About | Million Laugh Entertainment',
+  'Meet the Million Laugh Entertainment team, creating memorable events, venues and brand experiences in Sri Lanka.',
+);
 const glassTints = ['glass--mint', 'glass--violet'];
 </script>
 <template>

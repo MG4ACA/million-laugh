@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { gallery, type GalleryItem } from '~/data/site'
-useHead({ title: 'Gallery | Million Laugh Entertainment' })
+usePageSeo(
+  'Event Gallery | Million Laugh Entertainment',
+  'Browse photos and videos from sports, corporate and entertainment events produced by Million Laugh Entertainment.',
+)
 const cats = ['All', 'Sports', 'Corporate', 'Spaces', 'Activations']
 const active = ref('All')
 const filteredItems = computed(() => gallery.filter(g => active.value === 'All' || g.cat === active.value))

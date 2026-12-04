@@ -6,7 +6,7 @@ if (idx < 0) throw createError({ statusCode: 404, statusMessage: 'Project not fo
 const p = projects[idx]
 const next = projects[(idx + 1) % projects.length]
 const more = projects.filter(x => x.slug !== p.slug && !x.placeholder).slice(0, 3)
-useHead({ title: `${p.t} | Million Laugh Entertainment` })
+usePageSeo(`${p.t} | Million Laugh Entertainment`, p.d)
 </script>
 <template>
   <div>

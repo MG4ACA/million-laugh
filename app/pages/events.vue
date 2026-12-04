@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { upcoming, recent } from '~/data/site'
-useHead({ title: 'Events | Million Laugh Entertainment' })
+usePageSeo(
+  'Events | Million Laugh Entertainment',
+  'Explore upcoming and recent events produced and managed by Million Laugh Entertainment in Sri Lanka.',
+)
 const glassTints = ['glass--mint', 'glass--sky', 'glass--amber', 'glass--violet', 'glass--coral']
 const expandedEvent = ref<number | null>(null)
 
