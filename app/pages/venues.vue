@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { venues, projects } from '~/data/site'
-useHead({ title: 'Venues and assets | Million Laugh Entertainment' })
+usePageSeo(
+  'Event Venues and Assets | Million Laugh Entertainment',
+  'Discover Million Laugh Entertainment venues and event infrastructure in Sri Lanka, including permanent marquee and ground protection solutions.',
+)
 const bia = projects.find(p => p.slug === 'bia-departure-expansion')!
 </script>
 <template>

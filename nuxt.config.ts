@@ -1,35 +1,28 @@
+import { staticRoutes } from './app/routes'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
   css: ['~/assets/css/main.css'],
 
-  // Static site generation for VPS deployment
-  ssr: false,
+  ssr: true,
   nitro: {
     preset: 'static',
+    prerender: {
+      routes: staticRoutes,
+      crawlLinks: true,
+    },
   },
 
   // Sitemap generation
   modules: ['@nuxtjs/sitemap'],
   site: {
-    url: 'https://millionlaugh.com', // Update this with your actual domain
+    url: 'https://millionlaugh.com',
     name: 'Million Laugh Entertainment',
+    trailingSlash: true,
   },
   sitemap: {
-    // Generate sitemap.xml automatically during build
-    sources: ['/api/__sitemap__/urls'],
-    // Include these routes in sitemap
-    routes: [
-      '/',
-      '/about',
-      '/services',
-      '/events',
-      '/venues',
-      '/gallery',
-      '/contact',
-      '/csr',
-      '/work',
-    ],
+    routes: staticRoutes,
     // Sitemap options
     gzip: true,
     stylesheet: '/sitemap.xsl',

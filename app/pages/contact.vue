@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { contact } from '~/data/site';
-useHead({ title: 'Contact | Million Laugh Entertainment' });
+usePageSeo(
+  'Contact | Million Laugh Entertainment',
+  'Contact Million Laugh Entertainment to plan your next corporate event, sports event, product launch or brand activation in Sri Lanka.',
+);
 const info = [
   { k: 'Visit', v: contact.address },
   { k: 'Email', v: contact.email },

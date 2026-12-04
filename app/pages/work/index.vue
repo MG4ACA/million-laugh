@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { projects, filters } from '~/data/site'
-useHead({ title: 'Work | Million Laugh Entertainment' })
+usePageSeo(
+  'Our Work | Million Laugh Entertainment',
+  'See event case studies from Million Laugh Entertainment, including sports ceremonies, exhibitions, brand activations and corporate events.',
+)
 const active = ref('All')
 const featured = projects.find(p => p.featured)!
 const list = computed(() => projects.filter(p => !p.featured && (active.value === 'All' || p.filter === active.value)))
