@@ -2,7 +2,7 @@
 const IMG = (n: string) => `/images/${n}.jpg`;
 
 export const contact = {
-  address: '350 Makola Road, Kiribathgoda, Sri Lanka',
+  address: '350 Makola Road, Kiribathgoda, Kelaniya, Sri Lanka',
   email: 'info@millionlaugh.com',
   phone: '+94 718 693 327',
   whatsapp: '+94 71 247 7777 ',
