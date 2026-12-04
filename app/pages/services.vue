@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { services, steps } from '~/data/site'
-useHead({ title: 'Services | Million Laugh Entertainment' })
+usePageSeo(
+  'Event Management Services | Million Laugh Entertainment',
+  'Explore corporate events, sports events, product launches, exhibitions and brand activation services from Million Laugh Entertainment.',
+)
 const glassTints = ['glass--mint', 'glass--violet', 'glass--sky', 'glass--coral']
 </script>
 <template>

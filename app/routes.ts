@@ -1,20 +1,14 @@
-// Explicit route definitions for sitemap generation
-// This ensures ALL pages are included in sitemap.xml even if not linked
+import { projects } from './data/site'
 
 export const staticRoutes = [
   '/',
-  '/about',
-  '/services',
-  '/events',
-  '/venues',
-  '/gallery',
-  '/contact',
-  '/csr',
-  '/work',
-];
-
-// Dynamic routes (if you add blog/posts later)
-// export const dynamicRoutes = async () => {
-//   const posts = await fetchPosts();
-//   return posts.map(post => `/blog/${post.slug}`);
-// };
+  '/about/',
+  '/services/',
+  '/events/',
+  '/venues/',
+  '/gallery/',
+  '/contact/',
+  '/csr/',
+  '/work/',
+  ...projects.filter(project => !project.placeholder).map(project => `/work/${project.slug}/`),
+]

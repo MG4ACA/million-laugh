@@ -11,7 +11,10 @@ import {
   upcoming,
   venues,
 } from '~/data/site';
-useHead({ title: 'Million Laugh Entertainment | Making moments memorable' });
+usePageSeo(
+  'Million Laugh Entertainment | Making moments memorable',
+  'Plan corporate events, sports events, product launches and brand activations in Sri Lanka with Million Laugh Entertainment.',
+);
 const featured = projects.find((p) => p.featured)!;
 const homeWork = projects.filter((p) => p.home).slice(0, 5);
 const glassTints = ['glass--mint', 'glass--amber'];

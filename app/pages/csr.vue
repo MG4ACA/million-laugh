@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { csr } from '~/data/site';
-useHead({ title: 'CSR | Million Laugh Entertainment' });
+usePageSeo(
+  'Corporate Social Responsibility | Million Laugh Entertainment',
+  "Learn about Million Laugh Entertainment's community, education and environmental corporate social responsibility initiatives.",
+);
 const glassTints = ['glass--mint', 'glass--violet', 'glass--coral', 'glass--sky', 'glass--amber'];
 </script>
 <template>
